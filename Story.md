@@ -1,0 +1,4 @@
+# The beginning
+It al began while I was mining for iron with 1.16 on a 1.18 server, because copper was mapped to iron, so I wouldn't know if I mined iron or copper until I picked it up and hovered my cursor over it, as you can imagine it was pretty frustrating; On one day I had enough and searched for a mod where I can change things based on things and was available for 1.16, one of the options was Optifine, but I was a sodium user so I found a mod called *Chime*, which was perfect for my needs, so I did it, the iron and copper is separated and I doesn't have to pick it up and hover over it, *BUT if I'm already here why not backport the other items too?* thinked in my self...
+
+#
