@@ -1,0 +1,19 @@
+### Already Achieved: 
+- Backporting items from latest to all the way down to 1.16
+- Make items also detectable when renamed
+
+
+### Currently Working On
+- Adding Optifine CIT support
+- Backporting the 1.21 items
+
+
+### What to come
+- Respackopts support [An options screen for the resources pack]
+- MoreCreativeTabs support [Backporting items into the creative inv]
+
+
+***
+
+
+**more minor things aren't mentioned here*
