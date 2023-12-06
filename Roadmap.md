@@ -4,6 +4,7 @@
 
 
 ### Currently Working On
+- Add proper support for the decorated pot
 - Adding Optifine CIT support
 - Backporting the 1.21 items
 
