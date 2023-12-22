@@ -12,6 +12,7 @@
 ### What to come
 - Respackopts support [An options screen for the resources pack]
 - MoreCreativeTabs support [Backporting items into the creative inv]
+- A version for servers, which doesn't requires Chime or CIT
 
 
 ***
